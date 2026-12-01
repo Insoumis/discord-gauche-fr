@@ -1,10 +1,11 @@
 .shelf {
     display: flex;
     flex-direction: column;
-    gap: 2vh;
+    gap: 8vh;
     margin-inline: 3vh;
 
     @media (width >=40rem) {
+        gap: 2vh;
         flex-direction: row;
         flex-wrap: wrap;
     }
@@ -32,10 +33,14 @@
 }
 
 .shelf-post-cnt {
-    flex-direction: column;
+    min-height: 300px;
+    max-height: 300px;
+    user-select: none;
 
     @media (width >=40rem) {
         display: flex;
+        min-height: 46vh;
+        max-height: 46vh;
     }
 }
 
@@ -54,11 +59,13 @@
     }
 }
 
-.shelf-post-cnt>a:hover {
-    @media (width >=40rem) {
-        border-color: var(--color-blanc);
-        transform: matrix(0.8, 0.05, 0, 0.8, 1, 0);
-        color: var(--color-blanc);
+.shelf-post-cnt:hover {
+    a {
+        @media (width >=40rem) {
+            border-color: var(--color-blanc);
+            transform: matrix(0.8, 0.05, 0, 0.8, 1, 0);
+            color: var(--color-blanc);
+        }
     }
 }
 

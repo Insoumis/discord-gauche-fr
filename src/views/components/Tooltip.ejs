@@ -1,4 +1,4 @@
-<div id="tooltip">
+<div id="tooltip" class="glowbox">
     <span id="tooltip-text"></span>
 </div>
 <style>
@@ -9,24 +9,30 @@
         z-index: 1;
         bottom: 0;
         right: 0;
-        width: 100vh;
         overflow: hidden;
-        transition: height 500ms;
-        height: 0;
+        transition: opacity 500ms, margin 200ms;
+        height: 10vh;
+        width: 100vh;
+        margin-bottom: -10vh;
+        margin-right: -10vh;
         display: none;
         flex-direction: row;
         align-items: flex-start;
         gap: 1vh;
-        background-color: rgba(58, 58, 58, 0.834);
+        background-color: rgba(58, 58, 58, 0.55);
         border: none;
-        height: 0;
+        opacity: 0;
+        transform: matrix(0.95, 0.02, 0, 0.95, 1, 0);
 
         @media (width >=40rem) {
             display: flex;
         }
     }
+
     #tooltip.visible {
-        height: 10vh;
+        opacity: 1;
+        margin-bottom: 2vh;
+        margin-right: 2vh;
         border: solid 1px var(--color-violet);
     }
 

@@ -15,6 +15,7 @@
                 background-color: var(--color-noir);
                 color: lightgrey;
                 font-family: Grotesk;
+                overflow: hidden;
             }
 
             #menus {
@@ -26,6 +27,15 @@
                 color: var(--color-blanc);
                 z-index: 1;
                 scroll-behavior: smooth;
+
+
+                background-color: var(--color-noir);
+                opacity: 0.8;
+                background: radial-gradient(circle, transparent 20%, var(--color-noir) 20%, var(--color-noir) 80%, transparent 80%, transparent),
+                    radial-gradient(circle, transparent 20%, var(--color-noir) 20%, var(--color-noir) 80%, transparent 80%, transparent) 5vh 5vh,
+                    linear-gradient(#cd443a50 1px, transparent 1px) 0 -1px,
+                    linear-gradient(90deg, #cd443a50 1px, var(--color-noir) 1px) -1px 0;
+                background-size: 10vh 10vh, 10vh 10vh, 5vh 5vh, 5vh 5vh;
             }
 
             .category {
